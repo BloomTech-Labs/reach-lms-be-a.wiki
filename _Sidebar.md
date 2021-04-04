@@ -3,6 +3,6 @@
 - Technical Pages
   - [RESTful Design & HATEOAS](https://github.com/Lambda-School-Labs/reach-lms-be-a/wiki/RESTful-Design-&-HATEOAS#restful-design--hateoas)
   - [Model Assemblers](https://github.com/Lambda-School-Labs/reach-lms-be-a/wiki/Model-Assemblers#representational-model-assemblers)
-  - [Database Design]
+  - [Database Design](https://github.com/Lambda-School-Labs/reach-lms-be-a/wiki/Database-Design#database-schema)
 - Future Teams
   - [Potential Features & Focus Points](https://github.com/Lambda-School-Labs/reach-lms-be-a/wiki/Future-Features#future-feature-possibilities)
