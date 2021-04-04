@@ -1,1 +1,1 @@
-s
+[Reach LMS as a Product](https://github.com/Lambda-School-Labs/reach-lms-be-a/wiki/Home/)
