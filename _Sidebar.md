@@ -1,3 +1,13 @@
-* Home
-* Understanding this Product
-* Model Assemblers
+- [Understanding Reach LMS as a Product](#understanding-reach-lms-as-a-product)
+    * [Introduction](#introduction)
+    + [Big Picture](#big-picture)
+    + [Current Development](#current-development)
+    + [Curriculum Hierarchy](#curriculum-hierarchy)
+      - [Programs](#programs)
+      - [Courses](#courses)
+      - [Modules](#modules)
+      - [Tags](#tags)
+    + [Types of Users and their Permissions](#types-of-users-and-their-permissions)
+      - [ADMIN](#admin)
+      - [TEACHER](#teacher)
+      - [STUDENT](#student)
