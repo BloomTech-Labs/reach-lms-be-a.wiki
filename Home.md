@@ -1,18 +1,19 @@
 # Understanding Reach LMS as a Product
 
 - [Understanding Reach LMS as a Product](#understanding-reach-lms-as-a-product)
-    * [Introduction](#introduction)
-    + [Big Picture](#big-picture)
-    + [Current Development](#current-development)
-    + [Curriculum Hierarchy](#curriculum-hierarchy)
-      - [Programs](#programs)
-      - [Courses](#courses)
-      - [Modules](#modules)
-      - [Tags](#tags)
-    + [Types of Users and their Permissions](#types-of-users-and-their-permissions)
-      - [ADMIN](#admin)
-      - [TEACHER](#teacher)
-      - [STUDENT](#student)
+  - [Introduction](#introduction)
+  - [Big Picture](#big-picture)
+  - [Current Development](#current-development)
+  - [Curriculum Hierarchy](#curriculum-hierarchy)
+    - [Programs](#programs)
+    - [Courses](#courses)
+    - [Modules](#modules)
+    - [Tags](#tags)
+  - [Types of Users and their Permissions](#types-of-users-and-their-permissions)
+    - [ADMIN](#admin)
+    - [TEACHER](#teacher)
+    - [STUDENT](#student)
+
 ---
 
 ## Introduction
@@ -41,8 +42,8 @@ Long-term, we hope to provide users with the following:
    control over the hierarchy of various resources
 1. Flexible control over groups of users all the way down to granular permissions for what each user specifically can
    and cannot do to any content in the system
-1. Support for Assignments, Grades, and Graduation Lifecycles
-1. Support for User Management Lifecycles from user on-boarding to editing user's roles or outright blocking user access
+1. Support for Assignments, Grades, and Graduation life-cycles
+1. Support for User Management & user life-cycles from user on-boarding to editing user's roles or outright blocking user access
 1. Incredibly fast response times of all media from the Database to the End-User, whether that user is on a desktop or
    solar-charged mobile phone.
 
@@ -83,7 +84,7 @@ Courses should contain the following fields:
 - `coursedescription` — A description of this course—what does it teach? who does it teach?
 - `program` — The program to which this course belongs
 - `users` — A collection of users "enrolled" in this course. This set will include both TEACHER and STUDENT users
-    - TEACHER and STUDENT users are differentiated by their role, not a separate join table
+  - TEACHER and STUDENT users are differentiated by their role, not a separate join table
 - `modules` — A collection of modules that belong to this course
 - `tag` — A tag selected from the list defined of available tags set by the ADMIN when creating the Program to which
   this course belongs.
@@ -129,4 +130,3 @@ specify a tag with which it should be associated.
 ### TEACHER
 
 ### STUDENT
-
