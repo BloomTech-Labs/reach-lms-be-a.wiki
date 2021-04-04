@@ -1,6 +1,6 @@
-# Reach LMS Backend — Java | Spring Boot | REST
+# Understanding Reach LMS as a Product
 
-- [Reach LMS Backend — Java | Spring Boot | REST](#reach-lms-backend--java--spring-boot--rest)
+- [Understanding Reach LMS as a Product](#understanding-reach-lms-as-a-product)
     * [Introduction](#introduction)
     * [Understanding the Product](#understanding-the-product)
         + [Big Picture](#big-picture)
@@ -14,16 +14,6 @@
             - [ADMIN](#admin)
             - [TEACHER](#teacher)
             - [STUDENT](#student)
-    * [Understanding this Backend](#understanding-this-backend)
-        + [What does it do? This backend can...](#what-does-it-do-this-backend-can)
-        + [What do we value? This backend strives to...](#what-do-we-value-this-backend-strives-to)
-    * [Database Design](#database-design)
-        + [Database Schema](#database-schema)
-        + [Models](#models)
-        + [Tables](#tables)
-    * [RESTful Design](#restful-design)
-        + [HATEOAS](#hateoas)
-    
 ---
 
 ## Introduction
