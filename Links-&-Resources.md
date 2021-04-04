@@ -3,7 +3,7 @@
 - Spring HATEOAS (v1.2.4)
   - [Reference Docs](https://docs.spring.io/spring-hateoas/docs/1.2.4/reference/html/#reference)
   - [API Docs](https://docs.spring.io/spring-hateoas/docs/1.2.4/api/)
-- Spring REST Tutorial
+- Spring REST & HATEOAS Tutorial — FULL WALK THROUGH
   - [From the Beginning](https://spring.io/guides/tutorials/rest)
   - [New Content — What makes something RESTful?](https://spring.io/guides/tutorials/rest/#_what_makes_something_restful)
   - [Conditional Links — HATEOAS Section](https://spring.io/guides/tutorials/rest/#_building_links_into_your_rest_api)
