@@ -6,3 +6,5 @@
   - [Database Design](https://github.com/Lambda-School-Labs/reach-lms-be-a/wiki/Database-Design#database-schema)
 - Future Teams
   - [Potential Features & Focus Points](https://github.com/Lambda-School-Labs/reach-lms-be-a/wiki/Future-Features#future-feature-possibilities)
+- Resources
+  - [Links & Resources]()
