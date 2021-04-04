@@ -1,5 +1,5 @@
 - Info
   - [Reach LMS as a Product](https://github.com/Lambda-School-Labs/reach-lms-be-a/wiki/Home/)
 - Technical Pages
-  - [RESTful Design & HATEOAS](https://github.com/Lambda-School-Labs/reach-lms-be-a/wiki/Model-Assemblers#representational-model-assemblers)
+  - [RESTful Design & HATEOAS](https://github.com/Lambda-School-Labs/reach-lms-be-a/wiki/RESTful-Design-&-HATEOAS#restful-design--hateoas)
   - [Model Assemblers](https://github.com/Lambda-School-Labs/reach-lms-be-a/wiki/Model-Assemblers#representational-model-assemblers)
