@@ -1,4 +1,4 @@
-- [Understanding Reach LMS as a Product](#understanding-reach-lms-as-a-product)
+- [Reach LMS as a Product](#understanding-reach-lms-as-a-product)
     * [Introduction](#introduction)
     + [Big Picture](#big-picture)
     + [Current Development](#current-development)
