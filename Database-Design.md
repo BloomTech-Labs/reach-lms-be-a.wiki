@@ -2,7 +2,7 @@
 
 ## Database Schema
 
-![Image of Database Layout](db_schema_reach_lms.png)
+![Image of Database Layout](https://github.com/Lambda-School-Labs/reach-lms-be-a/blob/main/db_schema_reach_lms.png)
 
 ## Models
 
