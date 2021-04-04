@@ -1,3 +1,3 @@
 - [Reach LMS as a Product](https://github.com/Lambda-School-Labs/reach-lms-be-a/wiki/Home/)
 - Technical Pages
-  - [Model Assemblers](https://github.com/Lambda-School-Labs/reach-lms-be-a/wiki/Model-Asemblers/)
+  - [Model Assemblers](https://github.com/Lambda-School-Labs/reach-lms-be-a/wiki/Model-Assemblers#representational-model-assemblers)
