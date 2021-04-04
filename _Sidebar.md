@@ -7,4 +7,4 @@
 - Future Teams
   - [Potential Features & Focus Points](https://github.com/Lambda-School-Labs/reach-lms-be-a/wiki/Future-Features#future-feature-possibilities)
 - Resources
-  - [Links & Resources]()
+  - [Links & Resources](https://github.com/Lambda-School-Labs/reach-lms-be-a/wiki/Links-&-Resources#links--resources)
