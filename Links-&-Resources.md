@@ -1,0 +1,8 @@
+- Spring HATEOAS (v1.2.4)
+  - Reference Docs
+  - API Docs
+- Spring REST Tutorial
+  - From the Beginning
+  - New Content — What makes something RESTful?
+  - Conditional Links — HATEOAS Section
+- Okta 
